@@ -6,31 +6,6 @@
 Kumpulan jawaban **5 soal Latihan Exception Handling** menggunakan Java.
 Setiap soal dikerjakan di file terpisah dan sudah diuji dengan `javac` + `java`.
 
-## Daftar File
-
-| File | Soal | Materi |
-|---|---|---|
-| [`Soal1.java`](Soal1.java) | Tebak output | `try`, `catch`, `finally` |
-| [`Soal2.java`](Soal2.java) | Identifikasi exception | `ArithmeticException`, `NullPointerException`, dll. |
-| [`Soal3.java`](Soal3.java) | Perbaiki bug | Urutan `catch` + buffer `Scanner` |
-| [`Soal4.java`](Soal4.java) | `throw` & `throws` | Validasi penarikan saldo |
-| [`Soal5.java`](Soal5.java) | Praktik ngoding | Multi-catch, loop, `finally` |
-
-## Cara Menjalankan
-
-```bash
-cd Day11PBO
-javac *.java
-
-java Soal1
-java Soal2
-java Soal3
-java Soal4
-java Soal5
-```
-
-> `Soal3` dan `Soal5` meminta input melalui keyboard.
-
 ---
 
 ## Soal 1 — `try`, `catch`, `finally`
