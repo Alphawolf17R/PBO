@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 // =====================================================
 // CLASS KAS (induk / superclass)
 // P2: tipe data, variabel, ekspresi | P3: if-else
@@ -9,6 +11,7 @@ public class Kas {
     private long saldo;
     private long totalMasuk;
     private long totalKeluar;
+    private ArrayList<Long> riwayatKeluar;
 
     // Constructor
     public Kas(String nama, long saldoAwal) {
@@ -16,6 +19,7 @@ public class Kas {
         this.saldo = saldoAwal;
         this.totalMasuk = 0;
         this.totalKeluar = 0;
+        this.riwayatKeluar = new ArrayList<>();
     }
 
     // Getter
@@ -23,6 +27,7 @@ public class Kas {
     public long getSaldo() { return saldo; }
     public long getTotalMasuk() { return totalMasuk; }
     public long getTotalKeluar() { return totalKeluar; }
+    public ArrayList<Long> getRiwayatKeluar() { return riwayatKeluar; }
 
     // Setter
     public void setNama(String nama) {
@@ -43,7 +48,12 @@ public class Kas {
         if (jumlah <= 0 || jumlah > saldo) return false;
         saldo -= jumlah;
         totalKeluar += jumlah;
+        riwayatKeluar.add(jumlah);
         return true;
+    }
+
+    public String getJenis() {
+        return "Kas Biasa";
     }
 
     public String getStatus() {

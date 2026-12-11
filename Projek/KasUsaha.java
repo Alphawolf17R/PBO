@@ -24,6 +24,11 @@ public class KasUsaha extends Kas {
     }
 
     @Override
+    public String getJenis() {
+        return "Kas Usaha";
+    }
+
+    @Override
     public String getStatus() {
         if (getSaldo() >= 1000000) return "LANCAR (USAHA)";
         if (getSaldo() >= 10000) return "CUKUP (USAHA)";

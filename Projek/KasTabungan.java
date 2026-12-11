@@ -27,8 +27,13 @@ public class KasTabungan extends Kas {
     }
 
     @Override
+    public String getJenis() {
+        return "Kas Tabungan";
+    }
+
+    @Override
     public String getStatus() {
-        if ( getSaldo () >=  500000) return "SEHAT (TABUNGAN)";
+        if (getSaldo() >= 500000) return "SEHAT (TABUNGAN)";
         return "MENIPIS (TABUNGAN)";
     }
 
