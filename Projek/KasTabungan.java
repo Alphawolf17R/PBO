@@ -1,12 +1,12 @@
 // =====================================================
-// INHERITANCE: KasTabungan extends Kas
-// P7: inheritance & overriding
+// INHERITANCE: KasTabungan mewarisi (extends) class Kas
+// POLYMORPHISM: override getJenis() dan getStatus()
 // =====================================================
-public class KasTabungan extends Kas {
+public class KasTabungan extends Kas { // <-- INHERITANCE
     private double bunga; // 
     
     public KasTabungan(String nama, long saldoAwal, double bunga){
-        super(nama, saldoAwal);
+        super(nama, saldoAwal); // INHERITANCE: memanggil constructor superclass (Kas)
         this.bunga = bunga;
     }
     public double getBunga() {
@@ -23,15 +23,15 @@ public class KasTabungan extends Kas {
 
     public void tambahBunga() {
         long b = hitungBunga();
-        if (b > 0) tambahMasuk(b); 
+        if (b > 0) tambahMasuk(b); // INHERITANCE: memakai method warisan dari Kas
     }
 
-    @Override
+    @Override // POLYMORPHISM: bentuk getJenis() khusus KasTabungan
     public String getJenis() {
         return "Kas Tabungan";
     }
 
-    @Override
+    @Override // POLYMORPHISM: bentuk getStatus() khusus KasTabungan
     public String getStatus() {
         if (getSaldo() >= 500000) return "SEHAT (TABUNGAN)";
         return "MENIPIS (TABUNGAN)";

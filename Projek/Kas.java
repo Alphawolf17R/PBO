@@ -1,9 +1,10 @@
 import java.util.ArrayList;
 
 // =====================================================
-// CLASS KAS (induk / superclass)
+// CLASS KAS (induk / superclass)  <-- INHERITANCE: class induk
 // P2: tipe data, variabel, ekspresi | P3: if-else
 // P4: method & parameter            | P5/6: encapsulation & constructor, SETTER AND GETTER
+// P7: diwarisi oleh KasTabungan & KasUsaha, dan dipakai untuk polymorphism
 // =====================================================
 public class Kas {
     // Encapsulation: field dibuat private
@@ -52,10 +53,12 @@ public class Kas {
         return true;
     }
 
+    // POLYMORPHISM: method ini akan dioverride oleh subclass
     public String getJenis() {
         return "Kas Biasa";
     }
 
+    // POLYMORPHISM: method ini akan dioverride oleh subclass
     public String getStatus() {
         if (saldo >= 10000) return "AMAN";
         else return "MENIPIS";
